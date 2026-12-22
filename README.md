@@ -3,7 +3,7 @@
 **AI Infrastructure & Systems Engineer** · Rust · Python · Linux  
 Building **Model Context Protocol (MCP)** servers, local LLM tooling, and cross-platform DevOps automation.
 
-**Open to:** Remote B2B / Contractor roles worldwide (`UTC+5:30`, EU & US overlap)  
+**Open to:** Remote B2B / Contractor roles worldwide (EU & US overlap)  
 **Contact:** [levra772@gmail.com](mailto:levra772@gmail.com) · Telegram `@levra7`
 
 ---
